@@ -1,0 +1,30 @@
+{
+  "source": "https://github.com/MohnishDhangar/rag-pipeline-lab/blob/272b04ed2fa3e15fa5e591e927a2e8938761e6fe/eval/eval_results_backend.jsonl",
+  "records": [
+    {
+      "source_line": 13,
+      "strategy": "naive",
+      "backend": "dense",
+      "id": "b1_pinn_orig_03",
+      "question": "For the Navier-Stokes parameter-identification example, what were the estimated errors in lambda_1 and lambda_2 under noise-free vs. 1%-noise training data?",
+      "question_type": "single_document",
+      "ground_truth": "With noise-free training data, the errors in estimating lambda_1 and lambda_2 were 0.078% and 4.67%, respectively. With the training data corrupted by 1% uncorrelated Gaussian noise, the errors rose only slightly, to 0.17% and 5.70% respectively, showing the predictions remained robust to noise.",
+      "answer": "In the Navier‑Stokes inverse‑problem test the physics‑informed neural network identified the two unknown parameters with the following relative errors  \n\n| Training‑data condition | λ₁ error | λ₂ error |\n|--------------------------|----------|----------|\n| **Noise‑free** data      | **0.078 %** | **4.67 %** |\n| **1 % Gaussian noise**   | **0.17 %**  | **5.70 %** |\n\nThus, even when the measurements were corrupted with 1 % uncorrelated Gaussian noise, the errors only increased slightly (from 0.078 % to 0.17 % for λ₁ and from 4.67 % to 5.70 % for λ₂).",
+      "context_source": "strategy.retriever",
+      "error": null,
+      "retrieved_excerpt": "the error in estimating λ1 and λ2 is 0.078%, and 4.67%, respectively."
+    },
+    {
+      "source_line": 529,
+      "strategy": "hyde",
+      "backend": "colbert",
+      "id": "b1_pinn_orig_03",
+      "question": "For the Navier-Stokes parameter-identification example, what were the estimated errors in lambda_1 and lambda_2 under noise-free vs. 1%-noise training data?",
+      "question_type": "single_document",
+      "ground_truth": "With noise-free training data, the errors in estimating lambda_1 and lambda_2 were 0.078% and 4.67%, respectively. With the training data corrupted by 1% uncorrelated Gaussian noise, the errors rose only slightly, to 0.17% and 5.70% respectively, showing the predictions remained robust to noise.",
+      "answer": "The passage you provided does not contain the numerical results for the Navier‑Stokes parameter‑identification experiment. In particular, it does not give the estimated errors (or relative errors) for the learned coefficients λ₁ and λ₂ when the training data are noise‑free versus when they contain 1 % noise. To answer that question you would need to consult the part of the paper that reports those quantitative results (e.g., a table or a paragraph describing the identified λ‑values and their errors).",
+      "context_source": "fallback_plain_retriever",
+      "error": null
+    }
+  ]
+}

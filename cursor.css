@@ -1,0 +1,12 @@
+* .cursor-corner {box-sizing:border-box}
+.target-cursor{position:fixed;inset:0;z-index:9999;pointer-events:none;visibility:hidden;mix-blend-mode:difference;color:#fff}
+.target-cursor.visible{visibility:visible}
+.cursor-dot,.cursor-corner{position:absolute;top:0;left:0;will-change:transform;pointer-events:none}
+.cursor-dot{width:4px;height:4px;border-radius:50%;background:currentColor}
+.cursor-corner{width:11px;height:11px;border:2px solid currentColor;transform-origin:0 0}
+.cursor-corner:nth-child(2){border-right:0;border-bottom:0}
+.cursor-corner:nth-child(3){border-left:0;border-bottom:0}
+.cursor-corner:nth-child(4){border-left:0;border-top:0}
+.cursor-corner:nth-child(5){border-right:0;border-top:0}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){body.custom-cursor,body.custom-cursor *{cursor:none!important}}
+@media (prefers-reduced-motion:reduce),(hover:none),(pointer:coarse){.target-cursor{display:none!important}}
